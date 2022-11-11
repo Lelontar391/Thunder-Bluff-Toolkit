@@ -6,6 +6,9 @@
   <packaging>jar</packaging>
   <version>1.0-SNAPSHOT</version>
   <name>Thunder-Bluff-Toolkit</name>
+  <properties>
+    <github.global.server>github</github.global.server>
+  </properties>
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
@@ -111,16 +114,28 @@
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-source-plugin</artifactId>
         <version>3.0.1</version>
+        <configuration>
+          <attach>true</attach>
+        </configuration>
         <executions>
           <execution>
-            <phase>package</phase>
+            <phase>compile</phase>
             <goals>
-              <goal>jar</goal>
+              <goal>jar-no-fork</goal>
             </goals>
           </execution>
         </executions>
       </plugin>
-
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-site-plugin</artifactId>
+        <version>3.7.1</version>
+      </plugin>
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-project-info-reports-plugin</artifactId>
+        <version>3.0.0</version>
+      </plugin>
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-deploy-plugin</artifactId>
@@ -158,7 +173,7 @@
             <goals>
               <goal>site</goal>
             </goals>
-            <phase>deploy</phase>
+            <phase>site-deploy</phase>
           </execution>
         </executions>
       </plugin>
