@@ -4,7 +4,8 @@
   <groupId>com.thunder.bluff</groupId>
   <artifactId>Thunder-Bluff-Toolkit</artifactId>
   <packaging>jar</packaging>
-  <version>1.0-SNAPSHOT</version>
+<!--  <version>1.0-SNAPSHOT</version>-->
+  <version>1.0</version>
   <name>Thunder-Bluff-Toolkit</name>
   <properties>
     <github.global.server>github</github.global.server>
@@ -84,9 +85,9 @@
     </dependency>
     <!-- commons end -->
     <dependency>
-      <groupId>io.estatico</groupId>
-      <artifactId>bson-codec_2.12</artifactId>
-      <version>0.0.2</version>
+      <groupId>org.mongodb</groupId>
+      <artifactId>bson</artifactId>
+      <version>3.4.2</version>
     </dependency>
     <dependency>
       <groupId>com.google.guava</groupId>
