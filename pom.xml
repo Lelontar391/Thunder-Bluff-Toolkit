@@ -162,7 +162,7 @@
             <include>**/*</include>
           </includes>
           <!-- github远程存储outputDirectory标签内填的文件夹中的内容 -->
-          <repositoryName>Thunder-Bluff-Toolkit-Jar</repositoryName>
+          <repositoryName>Thunder-Bluff-Toolkit</repositoryName>
           <repositoryOwner>Lelontar391</repositoryOwner>
         </configuration>
         <executions>
