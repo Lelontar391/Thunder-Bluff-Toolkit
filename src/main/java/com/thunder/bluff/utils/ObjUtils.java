@@ -14,8 +14,8 @@ import org.apache.commons.collections4.MapUtils;
 import org.apache.commons.lang3.ArrayUtils;
 import org.apache.commons.lang3.StringUtils;
 import org.apache.commons.lang3.builder.ToStringBuilder;
-import org.dozer.DozerBeanMapper;
-import org.dozer.Mapper;
+import com.github.dozermapper.core.DozerBeanMapperBuilder;
+import com.github.dozermapper.core.Mapper;
 import org.springframework.util.CollectionUtils;
 
 import java.math.BigDecimal;
@@ -234,7 +234,7 @@ public class ObjUtils {
         if (mapper == null) {
             synchronized (ObjUtils.class) {
                 if (mapper == null) {
-                    mapper = new DozerBeanMapper();
+                    mapper = DozerBeanMapperBuilder.buildDefault();
                 }
             }
         }

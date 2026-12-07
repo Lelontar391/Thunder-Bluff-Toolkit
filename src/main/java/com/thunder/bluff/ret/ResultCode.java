@@ -3,7 +3,7 @@ package com.thunder.bluff.ret;
 import lombok.AllArgsConstructor;
 import lombok.Getter;
 
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletResponse;
 /**
  * <b><code>ResultCode</code></b>
  * <p/>

@@ -6,7 +6,7 @@ import lombok.ToString;
 import org.springframework.lang.Nullable;
 import org.springframework.util.ObjectUtils;
 
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletResponse;
 import java.io.Serializable;
 import java.util.Optional;
 

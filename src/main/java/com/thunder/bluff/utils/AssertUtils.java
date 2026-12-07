@@ -1,6 +1,6 @@
 package com.thunder.bluff.utils;
 
-import org.apache.logging.log4j.util.Strings;
+import org.apache.commons.lang3.StringUtils;
 import org.springframework.lang.Nullable;
 import org.springframework.util.CollectionUtils;
 
@@ -101,13 +101,13 @@ public class AssertUtils {
     }
 
     public static void isBlank(String str, String errorInfo) {
-        if (Strings.isNotBlank(str)) {
+        if (StringUtils.isNotBlank(str)) {
             throw new RuntimeException(errorInfo);
         }
     }
 
     public static void notBlank(String str, String errorInfo) {
-        if (Strings.isBlank(str)) {
+        if (StringUtils.isBlank(str)) {
             throw new RuntimeException(errorInfo);
         }
     }
