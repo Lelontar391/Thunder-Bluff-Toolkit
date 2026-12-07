@@ -99,7 +99,7 @@ public class CheckUtils {
 
     public void check() {
         if (!this.checks.isEmpty()) {
-            Iterator var1 = this.checks.iterator();
+            Iterator<Check> var1 = this.checks.iterator();
             Check check;
             do {
                 if (!var1.hasNext()) {
@@ -116,10 +116,7 @@ public class CheckUtils {
         if (this.checks.isEmpty()) {
             return msgList;
         } else {
-            Iterator var2 = this.checks.iterator();
-
-            while (var2.hasNext()) {
-                Check check = (Check) var2.next();
+            for (Check check : this.checks) {
                 if (check.check()) {
                     msgList.add(check.getMsg());
                 }
@@ -168,7 +165,7 @@ public class CheckUtils {
         }
     }
 
-    public static enum CheckType {
+    public enum CheckType {
         NULL,
         EMPTY,
         BLANK;
